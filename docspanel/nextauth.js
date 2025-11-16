@@ -12,3 +12,12 @@ export default (req, res) => {
     secret: process.env.NEXTAUTH_SECRET,
   });
 };
+# 1. Añadimos todos los cambios (incluido el borrado del json)
+git add -u
+git add docspanel/.env.local .gitignore || true   # si .env.local no existe, no pasa nada
+
+# 2. Reemplazamos el ÚLTIMO commit por uno corregido (sin secretos)
+git commit --amend --no-edit
+
+# 3. Enviamos al repo
+git push
