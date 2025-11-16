@@ -1,0 +1,16 @@
+<svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 24">
+<path id="Rectangle 85 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M2 0H7.5C8.60457 0 9.5 0.895431 9.5 2V7.5C9.5 8.60457 8.60457 9.5 7.5 9.5H2C0.89543 9.5 0 8.60457 0 7.5V2C0 0.89543 0.895431 0 2 0ZM2 1.5C1.72386 1.5 1.5 1.72386 1.5 2V7.5C1.5 7.77614 1.72386 8 2 8H7.5C7.77614 8 8 7.77614 8 7.5V2C8 1.72386 7.77614 1.5 7.5 1.5H2Z" fill="#0D6EFD"/>
+<path id="Rectangle 102 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M2 11.5H7.5C8.60457 11.5 9.5 12.3954 9.5 13.5V19C9.5 20.1046 8.60457 21 7.5 21H2C0.89543 21 0 20.1046 0 19V13.5C0 12.3954 0.895431 11.5 2 11.5ZM2 13C1.72386 13 1.5 13.2239 1.5 13.5V19C1.5 19.2761 1.72386 19.5 2 19.5H7.5C7.77614 19.5 8 19.2761 8 19V13.5C8 13.2239 7.77614 13 7.5 13H2Z" fill="#0D6EFD"/>
+<path id="Rectangle 100 (Stroke)" fill-rule="evenodd" clip-rule="evenodd" d="M13.5 0H19C20.1046 0 21 0.895431 21 2V7.5C21 8.60457 20.1046 9.5 19 9.5H13.5C12.3954 9.5 11.5 8.60457 11.5 7.5V2C11.5 0.89543 12.3954 0 13.5 0ZM13.5 1.5C13.2239 1.5 13 1.72386 13 2V7.5C13 7.77614 13.2239 8 13.5 8H19C19.2761 8 19.5 7.77614 19.5 7.5V2C19.5 1.72386 19.2761 1.5 19 1.5H13.5Z" fill="#0D6EFD"/>
+<rect id="Rectangle 99" x="3.5" y="3.5" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 93" x="11" y="11" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 103" x="3.5" y="15" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 101" x="15" y="3.5" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 96" x="11" y="16" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 94" x="16" y="11" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 98" x="16" y="18.5" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 97" x="18.5" y="13.5" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+<rect id="Rectangle 95" x="13.5" y="13.5" width="2.5" height="2.5" rx="1" fill="#0D6EFD"/>
+</g>
+</svg>
